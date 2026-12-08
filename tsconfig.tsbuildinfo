@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/db.ts","./src/main.tsx","./src/pdf.ts","./src/types.ts","./src/vite-env.d.ts","./src/components/kiosksignscreen.tsx","./src/components/pinmodal.tsx","./src/components/settingsview.tsx","./src/components/signaturepad.tsx","./src/components/visithistory.tsx","./src/components/visitsetupform.tsx"],"version":"5.9.3"}
